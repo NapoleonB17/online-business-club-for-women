@@ -31,4 +31,4 @@
 
 Если тревога неделями мешает спать или жить, обратись к психологу.
 
-Онлайн-версия с подсчётом: [тест на синдром самозванца](https://womanclub.blog/ru/sindrom-samozvanca/test/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=tpl-ru-imposter-self-check)
+Онлайн-версия с подсчётом: [тест на синдром самозванца](https://womanclub.blog/ru/sindrom-samozvanca/test/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-shablony-sindrom-samozvanca-samoproverka)

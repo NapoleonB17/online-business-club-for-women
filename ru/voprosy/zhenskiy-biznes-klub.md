@@ -1,6 +1,6 @@
 # Женский бизнес-клуб онлайн: вопросы о цене, формате и правилах
 
-Честные ответы о клубе [БУЛОЧКА](../README.ru.md), включая неудобные вопросы.
+Честные ответы о клубе [БУЛОЧКА](../README.md), включая неудобные вопросы.
 
 ## Участие и цена
 
@@ -10,7 +10,7 @@
 
 ### Сколько стоит женский бизнес-клуб?
 
-БУЛОЧКА стоит $5 в месяц. По открытым данным на декабрь 2026, онлайн-клубы стоят от $5 до 15 000 ₽ в месяц, а премиальные клубы с живыми встречами от 200 000 до 800 000 ₽ в год. [Сравнение клубов и цен](https://womanclub.blog/ru/reyting-zhenskih-biznes-klubov/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-zhenskiy-biznes-klub-voprosy).
+БУЛОЧКА стоит $5 в месяц. По открытым данным на декабрь 2026, онлайн-клубы стоят от $5 до 15 000 ₽ в месяц, а премиальные клубы с живыми встречами от 200 000 до 800 000 ₽ в год. [Сравнение клубов и цен](https://womanclub.blog/ru/reyting-zhenskih-biznes-klubov/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-voprosy-zhenskiy-biznes-klub).
 
 ### Что входит в $5?
 
@@ -30,7 +30,7 @@
 
 ### Кто принимает оплату и безопасно ли это?
 
-Оплата проходит через lava.top. Данные карты клуб не получает и не хранит. Условия: [оферта](https://womanclub.blog/oferta/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-zhenskiy-biznes-klub-voprosy).
+Оплата проходит через lava.top. Данные карты клуб не получает и не хранит. Условия: [оферта](https://womanclub.blog/oferta/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-voprosy-zhenskiy-biznes-klub).
 
 ## Подойдёт ли мне клуб
 
@@ -104,10 +104,10 @@
 
 ### Что будет с моими данными?
 
-В анкете мы спрашиваем имя, почту и телефон. Отписаться можно в любом письме, удалить данные по запросу. Подробнее: [политика конфиденциальности](https://womanclub.blog/privacy-policy-2/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-zhenskiy-biznes-klub-voprosy).
+В анкете мы спрашиваем имя, почту и телефон. Отписаться можно в любом письме, удалить данные по запросу. Подробнее: [политика конфиденциальности](https://womanclub.blog/privacy-policy-2/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-voprosy-zhenskiy-biznes-klub).
 
 ---
 
-**Два бесплатных гайда на почту:** [открой страницу клуба и нажми «Вступить в Булочку»](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-zhenskiy-biznes-klub-voprosy). Вернуться на [главную](../README.ru.md).
+**Два бесплатных гайда на почту:** [открой страницу клуба и нажми «Вступить в Булочку»](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-voprosy-zhenskiy-biznes-klub). Вернуться на [главную](../README.md).
 
 Данные по странам на декабрь 2026. Это общая информация, не юридическая, налоговая или медицинская консультация.

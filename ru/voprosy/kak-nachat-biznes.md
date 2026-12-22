@@ -14,7 +14,7 @@
 
 ### Какой бизнес открыть женщине с минимальными вложениями?
 
-Услуги и обучение: им не нужны помещение и товар. [Идеи бизнеса для женщин](https://womanclub.blog/ru/biznes-dlya-zhenshchin/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-kak-nachat-biznes-voprosy).
+Услуги и обучение: им не нужны помещение и товар. [Идеи бизнеса для женщин](https://womanclub.blog/ru/biznes-dlya-zhenshchin/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-voprosy-kak-nachat-biznes).
 
 ### Какой бизнес для женщины самый выгодный?
 
@@ -32,7 +32,7 @@
 
 ### Как найти первых клиентов без бюджета?
 
-Начни со знакомых, бывших коллег и подписчиков, потом тематические чаты и партнёрства. Готовый план: [первые клиенты за 14 дней](../templates/ru/first-clients-14-days.md). Подробнее: [как найти первых клиентов](https://womanclub.blog/ru/kak-nayti-pervyh-klientov/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-kak-nachat-biznes-voprosy).
+Начни со знакомых, бывших коллег и подписчиков, потом тематические чаты и партнёрства. Готовый план: [первые клиенты за 14 дней](../shablony/pervye-klienty-14-dney.md). Подробнее: [как найти первых клиентов](https://womanclub.blog/ru/kak-nayti-pervyh-klientov/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-voprosy-kak-nachat-biznes).
 
 ### Как найти первых клиентов психологу, коучу, мастеру маникюра?
 
@@ -50,7 +50,7 @@
 
 ### Как найти наставника в бизнесе?
 
-Ищи среди бывших руководителей и коллег, в бизнес-сообществах и на отраслевых встречах. Начни с одного конкретного вопроса: [готовое сообщение](../templates/ru/mentor-message.md).
+Ищи среди бывших руководителей и коллег, в бизнес-сообществах и на отраслевых встречах. Начни с одного конкретного вопроса: [готовое сообщение](../shablony/soobshchenie-nastavniku.md).
 
 ### Чем наставник отличается от коуча?
 
@@ -68,11 +68,11 @@
 
 ### Что такое синдром самозванца простыми словами?
 
-Это когда успехи ты объясняешь удачей и боишься, что тебя «разоблачат». Это не диагноз. Его описали психологи Полин Клэнс и Сюзанна Аймс в 1978 году. [Подробная статья](https://womanclub.blog/ru/sindrom-samozvanca/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-kak-nachat-biznes-voprosy).
+Это когда успехи ты объясняешь удачей и боишься, что тебя «разоблачат». Это не диагноз. Его описали психологи Полин Клэнс и Сюзанна Аймс в 1978 году. [Подробная статья](https://womanclub.blog/ru/sindrom-samozvanca/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-voprosy-kak-nachat-biznes).
 
 ### Как понять, что у меня синдром самозванца?
 
-Признаки: откладываешь запуск, пока не «готова», занижаешь цену, не веришь похвале. [Тест на синдром самозванца](https://womanclub.blog/ru/sindrom-samozvanca/test/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-kak-nachat-biznes-voprosy) или [самопроверка из 20 фраз](../templates/ru/imposter-self-check.md).
+Признаки: откладываешь запуск, пока не «готова», занижаешь цену, не веришь похвале. [Тест на синдром самозванца](https://womanclub.blog/ru/sindrom-samozvanca/test/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-voprosy-kak-nachat-biznes) или [самопроверка из 20 фраз](../shablony/sindrom-samozvanca-samoproverka.md).
 
 ### Как справиться с синдромом самозванца?
 
@@ -82,27 +82,27 @@
 
 ### Как открыть бизнес за границей?
 
-Сначала 3-5 платящих клиентов, потом страна и форма регистрации. Проверь статус, банк и налоговое резидентство. [Чек-лист](../templates/ru/before-you-register.md).
+Сначала 3-5 платящих клиентов, потом страна и форма регистрации. Проверь статус, банк и налоговое резидентство. [Чек-лист](../shablony/pered-registraciey-biznesa.md).
 
 ### В какой стране проще открыть бизнес иностранке?
 
-Для онлайн-дела в одиночку: Грузия, 1 день и налог 1% с оборота до 500 000 лари в год. [Таблица 13 стран](../data/countries.csv).
+Для онлайн-дела в одиночку: Грузия, 1 день и налог 1% с оборота до 500 000 лари в год. [Таблица 13 стран](../dannye/strany.csv).
 
 ### Сколько стоит открыть бизнес в Дубае?
 
-Реалистичный первый год с лицензией во фризоне Дубая и одной визой: 20 000-29 000 дирхамов, примерно $5 450-7 900. [Разбор](https://womanclub.blog/ru/biznes-v-dubae/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-kak-nachat-biznes-voprosy).
+Реалистичный первый год с лицензией во фризоне Дубая и одной визой: 20 000-29 000 дирхамов, примерно $5 450-7 900. [Разбор](https://womanclub.blog/ru/biznes-v-dubae/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-voprosy-kak-nachat-biznes).
 
 ### Как открыть бизнес в Дубае?
 
-Выбери фризону или материк, подай документы на лицензию (3-10 рабочих дней), потом виза, Emirates ID (2-4 недели) и счёт в банке. [Пошагово](https://womanclub.blog/ru/biznes-v-dubae/kak-otkryt/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-kak-nachat-biznes-voprosy).
+Выбери фризону или материк, подай документы на лицензию (3-10 рабочих дней), потом виза, Emirates ID (2-4 недели) и счёт в банке. [Пошагово](https://womanclub.blog/ru/biznes-v-dubae/kak-otkryt/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-voprosy-kak-nachat-biznes).
 
 ### Какой бизнес открыть в Дубае?
 
-С небольшим бюджетом: соцсети, контент, консультации, помощь с переездом. [Идеи](https://womanclub.blog/ru/biznes-v-dubae/idei/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-kak-nachat-biznes-voprosy).
+С небольшим бюджетом: соцсети, контент, консультации, помощь с переездом. [Идеи](https://womanclub.blog/ru/biznes-v-dubae/idei/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-voprosy-kak-nachat-biznes).
 
 ### Какие налоги на бизнес в Дубае?
 
-0% с прибыли до 375 000 дирхамов и 9% с суммы выше. Подоходного налога нет. [Подробно о налогах](https://womanclub.blog/ru/biznes-v-dubae/nalogi/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-kak-nachat-biznes-voprosy).
+0% с прибыли до 375 000 дирхамов и 9% с суммы выше. Подоходного налога нет. [Подробно о налогах](https://womanclub.blog/ru/biznes-v-dubae/nalogi/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-voprosy-kak-nachat-biznes).
 
 ### Как открыть бизнес в Грузии иностранке?
 
@@ -122,6 +122,6 @@
 
 ---
 
-**Два бесплатных гайда на почту:** [открой страницу клуба и нажми «Вступить в Булочку»](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-kak-nachat-biznes-voprosy). Вернуться на [главную](../README.ru.md).
+**Два бесплатных гайда на почту:** [открой страницу клуба и нажми «Вступить в Булочку»](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-voprosy-kak-nachat-biznes). Вернуться на [главную](../README.md).
 
 Данные по странам на декабрь 2026. Это общая информация, не юридическая, налоговая или медицинская консультация.

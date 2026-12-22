@@ -31,4 +31,4 @@
 
 Якщо тривога тижнями заважає спати чи жити, звернися до психолога.
 
-Онлайн-версія з підрахунком: [тест на синдром самозванця](https://womanclub.blog/uk/syndrom-samozvantsya/test/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=tpl-uk-imposter-self-check)
+Онлайн-версія з підрахунком: [тест на синдром самозванця](https://womanclub.blog/uk/syndrom-samozvantsya/test/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-shablony-syndrom-samozvantsya-samoperevirka)

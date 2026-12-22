@@ -20,4 +20,4 @@
 - [ ] I read the official site, not only blog posts
 - [ ] I asked a local accountant or lawyer about my case
 
-Country facts: [data/countries.csv](../../data/countries.csv)
+Country facts: [countries.csv](../data/countries.csv)

@@ -1,6 +1,6 @@
 # Women's business club FAQ: price, format, how it works
 
-Honest answers about [Busy Bee](../README.md), an online business club for women entrepreneurs, including the uncomfortable questions.
+Honest answers about [Busy Bee](../../README.md), an online business club for women entrepreneurs, including the uncomfortable questions.
 
 ## Membership and price
 
@@ -96,14 +96,10 @@ No. The club gives you people, knowledge and support. The result depends on what
 
 ### What happens to my personal data?
 
-The form asks for your name, email and phone. You can unsubscribe in any email and ask us to delete your data. Details: [privacy policy](https://womanclub.blog/privacy-policy-en/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-women-business-club-faq) and [terms](https://womanclub.blog/terms/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-women-business-club-faq).
-
-### Is Busy Bee the same as Bulochka (БУЛОЧКА)?
-
-It is one project with one founder. Busy Bee is the English-speaking club, [БУЛОЧКА](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-women-business-club-faq) is for Russian and Ukrainian speakers.
+The form asks for your name, email and phone. You can unsubscribe in any email and ask us to delete your data. Details: [privacy policy](https://womanclub.blog/privacy-policy-en/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-faq-women-business-club-faq) and [terms](https://womanclub.blog/terms/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-faq-women-business-club-faq).
 
 ---
 
-**Two free guides by email:** [open the club page and press JOIN THE HIVE](https://womanclub.blog/club/en/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-women-business-club-faq). Back to [main page](../README.md).
+**Two free guides by email:** [open the club page and press JOIN THE HIVE](https://womanclub.blog/club/en/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-faq-women-business-club-faq). Back to [main page](../../README.md).
 
 Country facts are as of December 2026. This is general information, not legal, tax or medical advice.

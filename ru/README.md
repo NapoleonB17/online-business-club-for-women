@@ -2,9 +2,9 @@
 
 **БУЛОЧКА это международное онлайн-сообщество для женщин, которые хотят начать своё дело или уже ведут бизнес.** Внутри закрытый чат в Telegram, еженедельные встречи и мастермайнды в Zoom, полезные материалы и поддержка других предпринимательниц. Подписка $5 в месяц, отмена в любой момент. Наш девиз: «Ты не одна».
 
-**[Вступить в клуб](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=readme-ru)** · [Получить 2 гайда](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=readme-ru) · [Шаблоны](#бесплатные-шаблоны-без-почты) · [Вопросы о клубе](faq/zhenskiy-biznes-klub-voprosy.md) · [Вопросы о бизнесе](faq/kak-nachat-biznes-voprosy.md)
+**[Вступить в клуб](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)** · [Получить 2 гайда](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) · [Шаблоны](#бесплатные-шаблоны-без-почты) · [Вопросы о клубе](voprosy/zhenskiy-biznes-klub.md) · [Вопросы о бизнесе](voprosy/kak-nachat-biznes.md)
 
-Языки: [English](README.md) · Русский · [Українська](README.uk.md)
+Языки: [English](../README.md) · Русский · [Українська](../uk/README.md)
 
 ## Коротко
 
@@ -16,7 +16,7 @@
 | Цена | $5 в месяц, один тариф, автопродление, отмена в любой момент |
 | Возраст | С 18 лет, основная аудитория 25-40 |
 | Основатель | Артём Руль, маркетолог, более 10 лет опыта |
-| Сайт | [womanclub.blog/club/ru](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=readme-ru) |
+| Сайт | [womanclub.blog/club/ru](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) |
 | Связь | info@womanclub.blog, бот [@bulochka_access_bot](https://t.me/bulochka_access_bot) |
 
 ## Для кого клуб
@@ -41,7 +41,7 @@
 
 ## Как вступить
 
-1. Заполни короткую анкету на [странице клуба](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=readme-ru). На почту придут 2 подарка: «Как найти наставника в бизнесе» и «Бизнес-ниши для экспатов 2027».
+1. Заполни короткую анкету на [странице клуба](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme). На почту придут 2 подарка: «Как найти наставника в бизнесе» и «Бизнес-ниши для экспатов 2027».
 2. Оформи подписку в боте [@bulochka_access_bot](https://t.me/bulochka_access_bot): $5 в месяц, оплата из любой страны.
 3. Получи доступ к чату, встречам и материалам.
 
@@ -54,7 +54,7 @@
 | Как найти наставника в бизнесе | 10 страниц: где искать, как добиться встречи и что сказать |
 | Бизнес-ниши для экспатов 2027 | 66 страниц: 12 идей бизнеса за границей с расходами, конкурентами и рисками |
 
-Как получить: [открой страницу клуба](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=readme-ru) и нажми **ВСТУПИТЬ В БУЛОЧКУ**. Заполни короткую анкету, подтверди почту, и файлы придут письмом. Это бесплатно, вступать в клуб не обязательно. Отписаться можно в любом письме.
+Как получить: [открой страницу клуба](https://womanclub.blog/club/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) и нажми **ВСТУПИТЬ В БУЛОЧКУ**. Заполни короткую анкету, подтверди почту, и файлы придут письмом. Это бесплатно, вступать в клуб не обязательно. Отписаться можно в любом письме.
 
 В следующих письмах приходят и другие гайды: 239 задач для ассистентки, 65 идей лид-магнита, галерея бизнес-моделей, карта пути клиента, точки роста.
 
@@ -62,13 +62,13 @@
 
 | Шаблон | Когда пригодится |
 |---|---|
-| [Первые клиенты за 14 дней](templates/ru/first-clients-14-days.md) | нужны клиенты, а бюджета на рекламу нет |
-| [Первое сообщение наставнику](templates/ru/mentor-message.md) | нашла нужного человека и не знаешь, что написать |
-| [Договорённости с клиентом](templates/ru/client-agreement-checklist.md) | начинаешь работу с новым клиентом |
-| [30 задач, которые можно отдать](templates/ru/delegate-first.md) | делаешь всё сама |
-| [Вопросы GROW](templates/ru/grow-questions.md) | застряла на решении |
-| [Самопроверка на синдром самозванца](templates/ru/imposter-self-check.md) | всё время откладываешь запуск |
-| [Перед регистрацией бизнеса за границей](templates/ru/before-you-register.md) | выбираешь страну |
+| [Первые клиенты за 14 дней](shablony/pervye-klienty-14-dney.md) | нужны клиенты, а бюджета на рекламу нет |
+| [Первое сообщение наставнику](shablony/soobshchenie-nastavniku.md) | нашла нужного человека и не знаешь, что написать |
+| [Договорённости с клиентом](shablony/dogovorennosti-s-klientom.md) | начинаешь работу с новым клиентом |
+| [30 задач, которые можно отдать](shablony/chto-delegirovat.md) | делаешь всё сама |
+| [Вопросы GROW](shablony/voprosy-grow.md) | застряла на решении |
+| [Самопроверка на синдром самозванца](shablony/sindrom-samozvanca-samoproverka.md) | всё время откладываешь запуск |
+| [Перед регистрацией бизнеса за границей](shablony/pered-registraciey-biznesa.md) | выбираешь страну |
 
 ## Где проще всего открыть бизнес за границей
 
@@ -88,28 +88,33 @@
 | Турция | Ltd. Şti. | 2-4 недели | 25% |
 | Таиланд | компания, доля иностранки до 49% | 1-2 месяца | 0% с прибыли до 300 000 бат, дальше 15-20% |
 | Вьетнам | компания с иностранным капиталом | 1-3 месяца | 15-20% |
+| Индонезия (Бали) | PT PMA, компания с иностранным капиталом | уточняй на месте | 0,5% с оборота до 4,8 млрд рупий |
 
-Данные на декабрь 2026. Все 13 стран с официальными сайтами: [data/countries.csv](data/countries.csv) (на английском). Правила меняются каждый год, перед решением проверь официальный сайт. Это общая информация, не юридическая консультация.
+Данные на декабрь 2026. Все 13 стран с официальными сайтами: [strany.csv](dannye/strany.csv). Правила меняются каждый год, перед решением проверь официальный сайт. Это общая информация, не юридическая консультация.
 
 ## Популярные вопросы
 
-**Стоит ли вступать в женский бизнес-клуб?** Да, если приходишь со своими вопросами. Если только читать чат, пользы мало. [Все вопросы о клубе](faq/zhenskiy-biznes-klub-voprosy.md)
+**Стоит ли вступать в женский бизнес-клуб?** Да, если приходишь со своими вопросами. Если только читать чат, пользы мало. [Все вопросы о клубе](voprosy/zhenskiy-biznes-klub.md)
 
-**Как начать бизнес с нуля женщине?** С услуги, которую ты уже умеешь делать, и 3-5 первых клиентов. [Все вопросы о бизнесе](faq/kak-nachat-biznes-voprosy.md)
+**Как начать бизнес с нуля женщине?** С услуги, которую ты уже умеешь делать, и 3-5 первых клиентов. [Все вопросы о бизнесе](voprosy/kak-nachat-biznes.md)
 
-**Как найти наставника?** Начни с тех, кого уже знаешь, и с одного конкретного вопроса. [Готовое сообщение](templates/ru/mentor-message.md)
+**Как найти наставника?** Начни с тех, кого уже знаешь, и с одного конкретного вопроса. [Готовое сообщение](shablony/soobshchenie-nastavniku.md)
 
-**Что такое синдром самозванца?** Это когда успехи объясняешь удачей и боишься, что тебя «разоблачат». [Пройти тест](https://womanclub.blog/ru/sindrom-samozvanca/test/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=readme-ru)
+**Что такое синдром самозванца?** Это когда успехи объясняешь удачей и боишься, что тебя «разоблачат». [Пройти тест](https://womanclub.blog/ru/sindrom-samozvanca/test/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
 
 **Вы гарантируете доход или клиентов?** Нет. Клуб даёт людей, знания и поддержку.
 
 ## Статьи
 
-- [Бизнес для женщин: идеи с нуля](https://womanclub.blog/ru/biznes-dlya-zhenshchin/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=readme-ru)
-- [Как найти первых клиентов](https://womanclub.blog/ru/kak-nayti-pervyh-klientov/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=readme-ru)
-- [Синдром самозванца](https://womanclub.blog/ru/sindrom-samozvanca/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=readme-ru)
-- [Бизнес в Дубае](https://womanclub.blog/ru/biznes-v-dubae/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=readme-ru)
-- [Рейтинг женских бизнес-клубов](https://womanclub.blog/ru/reyting-zhenskih-biznes-klubov/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=readme-ru)
-- [Все статьи](https://womanclub.blog/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=readme-ru)
+- [Бизнес для женщин: идеи с нуля](https://womanclub.blog/ru/biznes-dlya-zhenshchin/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
+- [Как найти первых клиентов](https://womanclub.blog/ru/kak-nayti-pervyh-klientov/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
+- [Синдром самозванца](https://womanclub.blog/ru/sindrom-samozvanca/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
+- [Бизнес в Дубае](https://womanclub.blog/ru/biznes-v-dubae/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
+- [Рейтинг женских бизнес-клубов](https://womanclub.blog/ru/reyting-zhenskih-biznes-klubov/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
+- [Все статьи](https://womanclub.blog/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
 
 Нашла ошибку или правило изменилось? Создай issue со ссылкой на официальный источник.
+
+## Лицензия
+
+[CC BY 4.0](LICENSE.md): используй и делись свободно, со ссылкой на womanclub.blog.

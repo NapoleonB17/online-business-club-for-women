@@ -28,7 +28,7 @@ Describe the offer in one line with a price and show it to 20-30 people. If thre
 
 ### How do I get my first clients with no money?
 
-Tell 30-50 people you know what you do and who you help. Then join communities where your clients are, and help first. Ready plan: [first clients in 14 days](../templates/en/first-clients-14-days.md).
+Tell 30-50 people you know what you do and who you help. Then join communities where your clients are, and help first. Ready plan: [first clients in 14 days](../templates/first-clients-14-days.md).
 
 ### How do I get my first client as a freelancer?
 
@@ -42,7 +42,7 @@ It depends on the niche. As a rough guide, 50-100 personal messages to the right
 
 ### How do I find a business mentor?
 
-Look among former bosses and colleagues, in business associations, incubators, chambers of commerce and founder communities. Start with one specific question: [message template](../templates/en/mentor-message.md).
+Look among former bosses and colleagues, in business associations, incubators, chambers of commerce and founder communities. Start with one specific question: [message template](../templates/mentor-message.md).
 
 ### How do I find a free business mentor?
 
@@ -64,13 +64,13 @@ A lasting feeling that you do not deserve your success and will be exposed, even
 
 ### What should I do if I have imposter syndrome?
 
-Write down facts: every Friday, 3 lines about what you did and what came of it. Talk about it with people who feel the same, and take small visible steps. If anxiety affects your sleep for weeks, see a professional. [Self-check: 20 statements](../templates/en/imposter-self-check.md).
+Write down facts: every Friday, 3 lines about what you did and what came of it. Talk about it with people who feel the same, and take small visible steps. If anxiety affects your sleep for weeks, see a professional. [Self-check: 20 statements](../templates/imposter-self-check.md).
 
 ## Business abroad
 
 ### How do I start a business in another country?
 
-First find 3-5 paying clients. Then choose the country, check which legal form is open to foreigners, open a bank account and find out where you will be tax resident. [Checklist](../templates/en/before-you-register.md).
+First find 3-5 paying clients. Then choose the country, check which legal form is open to foreigners, open a bank account and find out where you will be tax resident. [Checklist](../templates/before-you-register.md).
 
 ### Which country is easiest for a foreigner to start a business?
 
@@ -78,7 +78,7 @@ For a solo online business, Georgia: registration in 1 day and 1% tax on turnove
 
 ### How much does it cost to start a business in Dubai?
 
-With a Dubai free zone licence and one residence visa, a realistic first year is AED 20,000-29,000, about $5,450-7,900. [Full breakdown](https://womanclub.blog/en/business-in-dubai/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-start-a-business-faq).
+With a Dubai free zone licence and one residence visa, a realistic first year is AED 20,000-29,000, about $5,450-7,900. [Full breakdown](https://womanclub.blog/en/business-in-dubai/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-faq-start-a-business-faq).
 
 ### Can a woman own 100% of a business in Dubai?
 
@@ -86,7 +86,7 @@ Yes. In free zones you own the whole company, and on the mainland most activitie
 
 ### What business can a woman start in Dubai?
 
-With a small budget: social media, content, consulting, relocation help, event services. [Ideas for Dubai](https://womanclub.blog/en/business-in-dubai/ideas/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-start-a-business-faq).
+With a small budget: social media, content, consulting, relocation help, event services. [Ideas for Dubai](https://womanclub.blog/en/business-in-dubai/ideas/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-faq-start-a-business-faq).
 
 ### Can foreigners start a business in Vietnam?
 
@@ -106,6 +106,6 @@ Usually where you are tax resident. In most countries that means more than 183 d
 
 ---
 
-**Two free guides by email:** [open the club page and press JOIN THE HIVE](https://womanclub.blog/club/en/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-start-a-business-faq). Back to [main page](../README.md).
+**Two free guides by email:** [open the club page and press JOIN THE HIVE](https://womanclub.blog/club/en/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-faq-start-a-business-faq). Back to [main page](../../README.md).
 
 Country facts are as of December 2026. This is general information, not legal, tax or medical advice.

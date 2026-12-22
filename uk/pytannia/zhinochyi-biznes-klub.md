@@ -1,6 +1,6 @@
 # Жіночий бізнес-клуб онлайн: питання про ціну, формат і правила
 
-Чесні відповіді про клуб [БУЛОЧКА](../README.uk.md), зокрема на незручні питання.
+Чесні відповіді про клуб [БУЛОЧКА](../README.md), зокрема на незручні питання.
 
 ## Участь і ціна
 
@@ -96,10 +96,10 @@
 
 ### Що буде з моїми даними?
 
-В анкеті ми питаємо ім'я, пошту і телефон. Відписатися можна в будь-якому листі, видалити дані за запитом. Докладніше: [політика конфіденційності](https://womanclub.blog/privacy-policy-uk/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-zhinochyi-biznes-klub-pytannia).
+В анкеті ми питаємо ім'я, пошту і телефон. Відписатися можна в будь-якому листі, видалити дані за запитом. Докладніше: [політика конфіденційності](https://womanclub.blog/privacy-policy-uk/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-pytannia-zhinochyi-biznes-klub).
 
 ---
 
-**Два безкоштовні гайди на пошту:** [відкрий сторінку клубу і натисни «Вступити в Булочку»](https://womanclub.blog/club/uk/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-zhinochyi-biznes-klub-pytannia). Повернутися на [головну](../README.uk.md).
+**Два безкоштовні гайди на пошту:** [відкрий сторінку клубу і натисни «Вступити в Булочку»](https://womanclub.blog/club/uk/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-pytannia-zhinochyi-biznes-klub). Повернутися на [головну](../README.md).
 
 Дані про країни на грудень 2026. Це загальна інформація, не юридична, податкова чи медична консультація.

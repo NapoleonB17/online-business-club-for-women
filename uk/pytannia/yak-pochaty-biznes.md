@@ -28,7 +28,7 @@
 
 ### Як знайти перших клієнтів без бюджету?
 
-Серед знайомих, колишніх колег, у тематичних чатах і через партнерів зі схожою аудиторією. Готовий план: [перші клієнти за 14 днів](../templates/uk/first-clients-14-days.md).
+Серед знайомих, колишніх колег, у тематичних чатах і через партнерів зі схожою аудиторією. Готовий план: [перші клієнти за 14 днів](../shablony/pershi-kliyenty-14-dniv.md).
 
 ### Скільком людям треба написати?
 
@@ -36,7 +36,7 @@
 
 ### Як знайти ментора в бізнесі?
 
-Шукай у бізнес-асоціаціях, спільнотах, серед колишніх керівниць і колег. Почни з одного конкретного запитання: [готове повідомлення](../templates/uk/mentor-message.md).
+Шукай у бізнес-асоціаціях, спільнотах, серед колишніх керівниць і колег. Почни з одного конкретного запитання: [готове повідомлення](../shablony/povidomlennia-nastavnyku.md).
 
 ### Чим ментор відрізняється від коуча?
 
@@ -46,11 +46,11 @@
 
 ### Що таке синдром самозванця простими словами?
 
-Це коли успіхи ти пояснюєш удачею і боїшся, що тебе «викриють». Це не діагноз. Його описали психологині Полін Кленс і Сюзанна Аймс у 1978 році. [Докладна стаття](https://womanclub.blog/uk/syndrom-samozvantsya/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-yak-pochaty-biznes-pytannia).
+Це коли успіхи ти пояснюєш удачею і боїшся, що тебе «викриють». Це не діагноз. Його описали психологині Полін Кленс і Сюзанна Аймс у 1978 році. [Докладна стаття](https://womanclub.blog/uk/syndrom-samozvantsya/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-pytannia-yak-pochaty-biznes).
 
 ### Як зрозуміти, що в мене синдром самозванця?
 
-Ознаки: відкладаєш запуск, поки не «готова», занижуєш ціну, не віриш похвалі. [Тест на синдром самозванця](https://womanclub.blog/uk/syndrom-samozvantsya/test/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-yak-pochaty-biznes-pytannia) або [самоперевірка з 20 фраз](../templates/uk/imposter-self-check.md).
+Ознаки: відкладаєш запуск, поки не «готова», занижуєш ціну, не віриш похвалі. [Тест на синдром самозванця](https://womanclub.blog/uk/syndrom-samozvantsya/test/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-pytannia-yak-pochaty-biznes) або [самоперевірка з 20 фраз](../shablony/syndrom-samozvantsya-samoperevirka.md).
 
 ### Чому синдром самозванця посилюється після переїзду?
 
@@ -60,11 +60,11 @@
 
 ### Чи може українка відкрити бізнес у Польщі?
 
-Так. Зі статусом UKR, картою побиту або іншою легальною підставою можна зареєструвати JDG. Компанію sp. z o.o. можна відкрити незалежно від статусу. [Бізнес у Польщі](https://womanclub.blog/uk/biznes-u-polshchi/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-yak-pochaty-biznes-pytannia).
+Так. Зі статусом UKR, картою побиту або іншою легальною підставою можна зареєструвати JDG. Компанію sp. z o.o. можна відкрити незалежно від статусу. [Бізнес у Польщі](https://womanclub.blog/uk/biznes-u-polshchi/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-pytannia-yak-pochaty-biznes).
 
 ### Як відкрити бізнес у Польщі українці?
 
-Потрібні паспорт, PESEL, підстава перебування, адреса і Profil Zaufany або mObywatel. Заява в CEIDG займає 20-40 хвилин. [Покроково](https://womanclub.blog/uk/biznes-u-polshchi/yak-vidkryty/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-yak-pochaty-biznes-pytannia).
+Потрібні паспорт, PESEL, підстава перебування, адреса і Profil Zaufany або mObywatel. Заява в CEIDG займає 20-40 хвилин. [Покроково](https://womanclub.blog/uk/biznes-u-polshchi/yak-vidkryty/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-pytannia-yak-pochaty-biznes).
 
 ### Скільки коштує відкрити бізнес у Польщі?
 
@@ -88,10 +88,10 @@
 
 ### З чого почати бізнес за кордоном?
 
-З 3-5 перших клієнтів, а не з реєстрації. Потім перевір статус, форму, банк і податки: [чек-лист](../templates/uk/before-you-register.md).
+З 3-5 перших клієнтів, а не з реєстрації. Потім перевір статус, форму, банк і податки: [чек-лист](../shablony/pered-reyestratsiyeyu-biznesu.md).
 
 ---
 
-**Два безкоштовні гайди на пошту:** [відкрий сторінку клубу і натисни «Вступити в Булочку»](https://womanclub.blog/club/uk/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=faq-yak-pochaty-biznes-pytannia). Повернутися на [головну](../README.uk.md).
+**Два безкоштовні гайди на пошту:** [відкрий сторінку клубу і натисни «Вступити в Булочку»](https://womanclub.blog/club/uk/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-pytannia-yak-pochaty-biznes). Повернутися на [головну](../README.md).
 
 Дані про країни на грудень 2026. Це загальна інформація, не юридична, податкова чи медична консультація.
