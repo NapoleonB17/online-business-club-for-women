@@ -2,6 +2,7 @@
 
 ## You and your status
 - [ ] Does my visa or residence permit allow self-employment?
+- [ ] Do I need a separate right-to-work permit? In Georgia, for example, it is required since March 2026
 - [ ] How many days a year will I spend here? More than 183 days often means tax residency
 - [ ] Where am I tax resident now?
 

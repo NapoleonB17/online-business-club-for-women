@@ -74,7 +74,18 @@ First find 3-5 paying clients. Then choose the country, check which legal form i
 
 ### Which country is easiest for a foreigner to start a business?
 
-For a solo online business, Georgia: registration in 1 day and 1% tax on turnover up to GEL 500,000 a year. In the EU, Portugal and Spain are the simplest for freelancers. [Table of 13 countries](../data/countries.csv).
+It depends on where you may legally live and work. In the EU, Portugal and Spain are the simplest for freelancers. Georgia has the lowest tax, 1% of turnover up to GEL 500,000 a year, but foreigners need a right-to-work permit there. [Table of 13 countries](../data/countries.csv).
+
+### Do foreigners need a permit to run a business in Georgia?
+
+Yes, since 1 March 2026. Without permanent residence, a self-employed foreigner first gets the right to work at labourmigration.moh.gov.ge. The review takes up to 30 days and costs GEL 200, or 10 working days for GEL 400, with a video interview. A visa-free stay alone does not give the right to work. If all your clients are abroad, ask the agency about your case.
+
+### What changed in 2026 for foreigners who start a business?
+
+- Georgia: a right-to-work permit for self-employed foreigners from 1 March.
+- Poland: the VAT exemption limit went up to PLN 240,000 a year.
+- Cyprus: corporate tax is 15%.
+- Indonesia: companies registered after 22 April cannot use the 0.5% turnover tax.
 
 ### How much does it cost to start a business in Dubai?
 
@@ -98,7 +109,7 @@ Yes. With a tax number (NIF) you can register as self-employed online in 1 day. 
 
 ### Can I start a business in Bali?
 
-Yes, through a PT PMA company with an investment plan of at least IDR 10 billion per business line. For remote work with clients abroad there is the E33G visa, with income from $60,000 a year.
+Yes, through a PT PMA company with paid-up capital of IDR 2.5 billion and an investment plan over IDR 10 billion per business line. For remote work with clients abroad there is the E33G visa, with income from $60,000 a year.
 
 ### Do I pay tax where my company is or where I live?
 

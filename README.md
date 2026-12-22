@@ -70,11 +70,11 @@ How to get them: [open the club page](https://womanclub.blog/club/en/?utm_source
 
 ## Which country is easiest for a foreigner to start a small business?
 
-Short answer: for a solo online business, **Georgia** is the fastest and cheapest start (1 day, 1% of turnover up to GEL 500,000 a year). In the EU, **Portugal** and **Spain** are the simplest for freelancers.
+Short answer: there is no single easiest country, it depends on where you may legally live and work. In the EU, **Portugal** and **Spain** are the simplest for freelancers. The lowest tax for a solo business is in **Georgia** (1% of turnover up to GEL 500,000 a year), but since 1 March 2026 self-employed foreigners also need a right-to-work permit there.
 
 | Country | Form for foreigners | Setup | Small business tax | Watch out |
 |---|---|---|---|---|
-| Georgia | Individual entrepreneur | 1 day | 1% of turnover up to GEL 500,000 a year (small business status), 3% on the excess | Some activities are excluded (for example some consulting); banks can be strict |
+| Georgia | Individual entrepreneur | 1 day to register, plus a permit (up to 30 days) | 1% of turnover up to GEL 500,000 a year (small business status), 3% on the excess | Right-to-work permit required since 1 March 2026; some activities are excluded; banks can be strict |
 | Armenia | Individual entrepreneur | a few days | 0% micro-business up to AMD 24 million (consulting not included) | Check that your activity qualifies for micro-business |
 | Portugal | Self-employed (recibos verdes) or Lda | 1 day online with a NIF | Progressive IRS on 75% of service income | Residency appointments can take months |
 | Spain | Autonomo or SL | a few days (autonomo), 1-3 weeks (SL) | Progressive IRPF; social security flat rate EUR 80 a month in year one | Social security later depends on income |
@@ -86,7 +86,7 @@ Short answer: for a solo online business, **Georgia** is the fastest and cheapes
 | Turkey | Ltd. Sti. or A.S. | 2-4 weeks with documents | 25% corporate tax | Monthly accountant is mandatory |
 | Thailand | Company, foreign share up to 49% for restricted activities | 1-2 months | SME: 0% up to THB 300,000 profit, 15% up to THB 3 million, then 20% | Up to 100% foreign ownership needs BOI, a licence or a treaty |
 | Vietnam | Foreign-invested company (LLC) | 1-3 months | 15% with revenue up to VND 3 billion, 17% up to VND 50 billion, then 20% | The household business form is not open to foreigners |
-| Indonesia (Bali) | PT PMA (foreign-owned company) | check locally | 0.5% of turnover up to IDR 4.8 billion for a limited number of years | No work for Indonesian clients on E33G |
+| Indonesia (Bali) | PT PMA (foreign-owned company) | 1-2 months | 22% corporate tax; new companies cannot use the 0.5% turnover tax since 22 April 2026 | Paid-up capital IDR 2.5 billion; no work for Indonesian clients on E33G |
 
 As of December 2026. Rules change every year: check the official site from the CSV before you decide. This is general information, not legal or tax advice.
 
