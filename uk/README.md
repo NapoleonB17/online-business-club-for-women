@@ -76,7 +76,7 @@
 |---|---|---|---|
 | [Польща](https://womanclub.blog/uk/biznes-u-polshchi/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-readme) | JDG або sp. z o.o. | 1 день онлайн (JDG) | 12/32%, 19% або ryczałt 2-17% |
 | [Німеччина](https://womanclub.blog/uk/biznes-u-nimechchyni/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-readme) | Freiberufler або Gewerbe | 1-3 тижні | прогресивний податок на дохід |
-| Португалія | самозайнята | 1 день онлайн | прогресивний податок із 75% доходу від послуг |
+| [Португалія](https://womanclub.blog/uk/biznes-u-portuhalii/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-readme) | самозайнята | 1 день онлайн | прогресивний податок із 75% доходу від послуг |
 | [Іспанія](https://womanclub.blog/uk/biznes-v-ispanii/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-readme) | autónomo | кілька днів | прогресивний податок, соцвнесок €80 на місяць у перший рік |
 | Велика Британія | компанія Ltd | зазвичай до 24 годин | 19% із прибутку до £50 000 |
 | Кіпр | Ltd або самозайнята | 1-2 тижні | 15% для компаній |
@@ -112,6 +112,7 @@
 - [Бізнес у Чехії](https://womanclub.blog/uk/biznes-u-chekhii/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-readme)
 - [Бізнес в Італії](https://womanclub.blog/uk/biznes-v-italii/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-readme)
 - [Бізнес у Нідерландах](https://womanclub.blog/uk/biznes-u-niderlandakh/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-readme)
+- [Бізнес в Австрії](https://womanclub.blog/uk/biznes-v-avstrii/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-readme)
 - [Бізнес у Канаді](https://womanclub.blog/uk/biznes-u-kanadi/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-readme)
 - [Синдром самозванця](https://womanclub.blog/uk/syndrom-samozvantsya/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-readme)
 - [Усі статті](https://womanclub.blog/uk/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-readme)
