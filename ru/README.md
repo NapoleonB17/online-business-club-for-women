@@ -76,19 +76,19 @@
 
 | Страна | Форма | Срок | Налог для малого бизнеса |
 |---|---|---|---|
-| Грузия | ИП | 1 день, плюс разрешение на работу до 30 дней | 1% с оборота до 500 000 лари в год |
-| Армения | ИП | несколько дней | 0% для микробизнеса до 24 млн драмов (не консалтинг) |
-| Португалия | самозанятая | 1 день онлайн | прогрессивный налог с 75% дохода от услуг |
-| Испания | autónomo | несколько дней | прогрессивный налог, соцвзнос €80 в месяц в первый год |
-| ОАЭ (Дубай) | компания во фризоне | 1-4 недели | 0% с прибыли до 375 000 дирхамов, дальше 9% |
-| Кипр | Ltd или самозанятая | 1-2 недели | 15% для компаний |
-| Польша | JDG или sp. z o.o. | 1 день (JDG) | 12/32%, 19% или ryczałt 2-17% |
-| Германия | Freiberufler или Gewerbe | 1-3 недели | прогрессивный подоходный налог |
+| [Грузия](https://womanclub.blog/ru/biznes-v-gruzii/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) | ИП | 1 день, плюс разрешение на работу до 30 дней | 1% с оборота до 500 000 лари в год |
+| [Армения](https://womanclub.blog/ru/biznes-v-armenii/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) | ИП | несколько дней | 0% для микробизнеса до 24 млн драмов (не консалтинг) |
+| [Португалия](https://womanclub.blog/ru/biznes-v-portugalii/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) | самозанятая | 1 день онлайн | прогрессивный налог с 75% дохода от услуг |
+| [Испания](https://womanclub.blog/ru/biznes-v-ispanii/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) | autónomo | несколько дней | прогрессивный налог, соцвзнос €80 в месяц в первый год |
+| [ОАЭ (Дубай)](https://womanclub.blog/ru/biznes-v-dubae/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) | компания во фризоне | 1-4 недели | 0% с прибыли до 375 000 дирхамов, дальше 9% |
+| [Кипр](https://womanclub.blog/ru/biznes-na-kipre/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) | Ltd или самозанятая | 1-2 недели | 15% для компаний |
+| [Польша](https://womanclub.blog/ru/biznes-v-polshe/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) | JDG или sp. z o.o. | 1 день (JDG) | 12/32%, 19% или ryczałt 2-17% |
+| [Германия](https://womanclub.blog/ru/biznes-v-germanii/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) | Freiberufler или Gewerbe | 1-3 недели | прогрессивный подоходный налог |
 | Великобритания | компания Ltd | обычно до 24 часов | 19% с прибыли до £50 000 |
-| Турция | Ltd. Şti. | 2-4 недели | 25% |
-| Таиланд | компания, доля иностранки до 49% | 1-2 месяца | 0% с прибыли до 300 000 бат, дальше 15-20% |
-| Вьетнам | компания с иностранным капиталом | 1-3 месяца | 15-20% |
-| Индонезия (Бали) | PT PMA, компания с иностранным капиталом | 1-2 месяца | 22% налог на прибыль |
+| [Турция](https://womanclub.blog/ru/biznes-v-turcii/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) | Ltd. Şti. | 2-4 недели | 25% |
+| [Таиланд](https://womanclub.blog/ru/biznes-v-tailande/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) | компания, доля иностранки до 49% | 1-2 месяца | 0% с прибыли до 300 000 бат, дальше 15-20% |
+| [Вьетнам](https://womanclub.blog/ru/biznes-vo-vetname/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) | компания с иностранным капиталом | 1-3 месяца | 15-20% |
+| [Индонезия (Бали)](https://womanclub.blog/ru/biznes-na-bali/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme) | PT PMA, компания с иностранным капиталом | 1-2 месяца | 22% налог на прибыль |
 
 Данные на декабрь 2026. Все 13 стран с официальными сайтами: [strany.csv](dannye/strany.csv). Правила меняются каждый год, перед решением проверь официальный сайт. Это общая информация, не юридическая консультация.
 
@@ -110,6 +110,14 @@
 - [Как найти первых клиентов](https://womanclub.blog/ru/kak-nayti-pervyh-klientov/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
 - [Синдром самозванца](https://womanclub.blog/ru/sindrom-samozvanca/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
 - [Бизнес в Дубае](https://womanclub.blog/ru/biznes-v-dubae/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
+- [Бизнес за границей: с чего начать](https://womanclub.blog/ru/biznes-za-granicey/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
+- [Рейтинг стран для бизнеса](https://womanclub.blog/ru/biznes-za-granicey/reyting-stran/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
+- [Бизнес в Европе: 10 стран](https://womanclub.blog/ru/biznes-v-evrope/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
+- [Бизнес в Казахстане](https://womanclub.blog/ru/biznes-v-kazahstane/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
+- [Бизнес в Сербии](https://womanclub.blog/ru/biznes-v-serbii/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
+- [Бизнес в Черногории](https://womanclub.blog/ru/biznes-v-chernogorii/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
+- [Бизнес в Израиле](https://womanclub.blog/ru/biznes-v-izraile/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
+- [Бизнес в США](https://womanclub.blog/ru/biznes-v-ssha/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
 - [Рейтинг женских бизнес-клубов](https://womanclub.blog/ru/reyting-zhenskih-biznes-klubov/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
 - [Все статьи](https://womanclub.blog/ru/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=ru-readme)
 

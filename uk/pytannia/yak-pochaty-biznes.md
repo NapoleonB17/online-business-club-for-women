@@ -76,11 +76,11 @@
 
 ### Чи можна отримати дофінансування на бізнес у Польщі?
 
-Так, від повітового бюро праці для зареєстрованих безробітних. За законом це до 6 середніх зарплат, умови в кожному бюро свої.
+Так, від повітового бюро праці для зареєстрованих безробітних. За законом це до 6 середніх зарплат, умови в кожному бюро свої. [Гранти і дофінансування](https://womanclub.blog/uk/biznes-u-polshchi/hranty/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-pytannia-yak-pochaty-biznes).
 
 ### Чи може українка відкрити бізнес у Німеччині?
 
-Так, за §24 самозайнятість можлива за певних умов. Перевір запис у своєму документі. Реєстрація Gewerbe коштує зазвичай 20-60 євро.
+Так, за §24 самозайнятість можлива за певних умов. Перевір запис у своєму документі. Реєстрація Gewerbe коштує зазвичай 20-60 євро. [Покроково](https://womanclub.blog/uk/biznes-u-nimechchyni/yak-vidkryty/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-pytannia-yak-pochaty-biznes).
 
 ### У якій країні найпростіше відкрити бізнес?
 
@@ -100,7 +100,7 @@
 
 ### З чого почати бізнес за кордоном?
 
-З 3-5 перших клієнтів, а не з реєстрації. Потім перевір статус, форму, банк і податки: [чек-лист](../shablony/pered-reyestratsiyeyu-biznesu.md).
+З 3-5 перших клієнтів, а не з реєстрації. Потім перевір статус, форму, банк і податки: [чек-лист](../shablony/pered-reyestratsiyeyu-biznesu.md). [Докладна стаття](https://womanclub.blog/uk/biznes-za-kordonom/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=uk-pytannia-yak-pochaty-biznes).
 
 ---
 

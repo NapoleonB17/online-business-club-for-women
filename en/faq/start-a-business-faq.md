@@ -70,15 +70,15 @@ Write down facts: every Friday, 3 lines about what you did and what came of it. 
 
 ### How do I start a business in another country?
 
-First find 3-5 paying clients. Then choose the country, check which legal form is open to foreigners, open a bank account and find out where you will be tax resident. [Checklist](../templates/before-you-register.md).
+First find 3-5 paying clients. Then choose the country, check which legal form is open to foreigners, open a bank account and find out where you will be tax resident. [Checklist](../templates/before-you-register.md). [Step-by-step guide](https://womanclub.blog/en/start-a-business-abroad/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-faq-start-a-business-faq).
 
 ### Which country is easiest for a foreigner to start a business?
 
-It depends on where you may legally live and work. In the EU, Portugal and Spain are the simplest for freelancers. Georgia has the lowest tax, 1% of turnover up to GEL 500,000 a year, but foreigners need a right-to-work permit there. [Table of 13 countries](../data/countries.csv).
+It depends on where you may legally live and work. In the EU, Portugal and Spain are the simplest for freelancers. Georgia has the lowest tax, 1% of turnover up to GEL 500,000 a year, but foreigners need a right-to-work permit there. [Table of 13 countries](../data/countries.csv). [Countries compared](https://womanclub.blog/en/best-countries-to-start-a-business/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-faq-start-a-business-faq).
 
 ### Do foreigners need a permit to run a business in Georgia?
 
-Yes, since 1 March 2026. Without permanent residence, a self-employed foreigner first gets the right to work at labourmigration.moh.gov.ge. The review takes up to 30 days and costs GEL 200, or 10 working days for GEL 400, with a video interview. A visa-free stay alone does not give the right to work. If all your clients are abroad, ask the agency about your case.
+Yes, since 1 March 2026. Without permanent residence, a self-employed foreigner first gets the right to work at labourmigration.moh.gov.ge. The review takes up to 30 days and costs GEL 200, or 10 working days for GEL 400, with a video interview. A visa-free stay alone does not give the right to work. If all your clients are abroad, ask the agency about your case. [Business in Georgia](https://womanclub.blog/en/business-in-georgia/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-faq-start-a-business-faq).
 
 ### What changed in 2026 for foreigners who start a business?
 
@@ -93,7 +93,7 @@ With a Dubai free zone licence and one residence visa, a realistic first year is
 
 ### Can a woman own 100% of a business in Dubai?
 
-Yes. In free zones you own the whole company, and on the mainland most activities are also open to 100% foreign ownership since 2021. There are no extra restrictions for women.
+Yes. In free zones you own the whole company, and on the mainland most activities are also open to 100% foreign ownership since 2021. There are no extra restrictions for women. [Free zone or mainland](https://womanclub.blog/en/business-in-dubai/free-zone/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-faq-start-a-business-faq).
 
 ### What business can a woman start in Dubai?
 
@@ -101,15 +101,15 @@ With a small budget: social media, content, consulting, relocation help, event s
 
 ### Can foreigners start a business in Vietnam?
 
-Yes, through a company with foreign investment. It takes 1-3 months. The household business form is not open to foreigners.
+Yes, through a company with foreign investment. It takes 1-3 months. The household business form is not open to foreigners. [Business in Vietnam](https://womanclub.blog/en/business-in-vietnam/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-faq-start-a-business-faq).
 
 ### Can foreigners start a business in Portugal?
 
-Yes. With a tax number (NIF) you can register as self-employed online in 1 day. To live there, non-EU citizens also need a visa, for example D8 or D2.
+Yes. With a tax number (NIF) you can register as self-employed online in 1 day. To live there, non-EU citizens also need a visa, for example D8 or D2. [Business in Portugal](https://womanclub.blog/en/business-in-portugal/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-faq-start-a-business-faq).
 
 ### Can I start a business in Bali?
 
-Yes, through a PT PMA company with paid-up capital of IDR 2.5 billion and an investment plan over IDR 10 billion per business line. For remote work with clients abroad there is the E33G visa, with income from $60,000 a year.
+Yes, through a PT PMA company with paid-up capital of IDR 2.5 billion and an investment plan over IDR 10 billion per business line. For remote work with clients abroad there is the E33G visa, with income from $60,000 a year. [Business in Bali](https://womanclub.blog/en/business-in-bali/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-faq-start-a-business-faq).
 
 ### Do I pay tax where my company is or where I live?
 

@@ -74,19 +74,19 @@ Short answer: there is no single easiest country, it depends on where you may le
 
 | Country | Form for foreigners | Setup | Small business tax | Watch out |
 |---|---|---|---|---|
-| Georgia | Individual entrepreneur | 1 day to register, plus a permit (up to 30 days) | 1% of turnover up to GEL 500,000 a year (small business status), 3% on the excess | Right-to-work permit required since 1 March 2026; some activities are excluded; banks can be strict |
+| [Georgia](https://womanclub.blog/en/business-in-georgia/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme) | Individual entrepreneur | 1 day to register, plus a permit (up to 30 days) | 1% of turnover up to GEL 500,000 a year (small business status), 3% on the excess | Right-to-work permit required since 1 March 2026; some activities are excluded; banks can be strict |
 | Armenia | Individual entrepreneur | a few days | 0% micro-business up to AMD 24 million (consulting not included) | Check that your activity qualifies for micro-business |
-| Portugal | Self-employed (recibos verdes) or Lda | 1 day online with a NIF | Progressive IRS on 75% of service income | Residency appointments can take months |
-| Spain | Autonomo or SL | a few days (autonomo), 1-3 weeks (SL) | Progressive IRPF; social security flat rate EUR 80 a month in year one | Social security later depends on income |
-| United Arab Emirates (Dubai) | Free zone company or mainland company | 1-4 weeks | 0% up to AED 375,000 profit, then 9% | Total first year in a free zone is about AED 20,000-29,000 |
-| Cyprus | Ltd or self-employed | 1-2 weeks | 15% corporate tax from 2026; personal income tax-free up to EUR 22,000 | Audit is required for every company |
-| Germany | Freiberufler or Gewerbe | 1-3 weeks | Progressive income tax; trade tax allowance EUR 24,500 for sole traders | Bureaucracy and language |
-| Poland | JDG (sole trader) or sp. z o.o. | 1 day online (JDG) | JDG 12/32%, flat 19% or ryczalt 2-17%; company CIT 9% or 19% | JDG is open only with certain residence statuses |
-| United Kingdom | Private limited company | usually within 24 hours online | 19% on profit up to GBP 50,000, 25% above GBP 250,000 | Identity verification with Companies House is required |
-| Turkey | Ltd. Sti. or A.S. | 2-4 weeks with documents | 25% corporate tax | Monthly accountant is mandatory |
-| Thailand | Company, foreign share up to 49% for restricted activities | 1-2 months | SME: 0% up to THB 300,000 profit, 15% up to THB 3 million, then 20% | Up to 100% foreign ownership needs BOI, a licence or a treaty |
-| Vietnam | Foreign-invested company (LLC) | 1-3 months | 15% with revenue up to VND 3 billion, 17% up to VND 50 billion, then 20% | The household business form is not open to foreigners |
-| Indonesia (Bali) | PT PMA (foreign-owned company) | 1-2 months | 22% corporate tax; new companies cannot use the 0.5% turnover tax since 22 April 2026 | Paid-up capital IDR 2.5 billion; no work for Indonesian clients on E33G |
+| [Portugal](https://womanclub.blog/en/business-in-portugal/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme) | Self-employed (recibos verdes) or Lda | 1 day online with a NIF | Progressive IRS on 75% of service income | Residency appointments can take months |
+| [Spain](https://womanclub.blog/en/business-in-spain/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme) | Autonomo or SL | a few days (autonomo), 1-3 weeks (SL) | Progressive IRPF; social security flat rate EUR 80 a month in year one | Social security later depends on income |
+| [United Arab Emirates (Dubai)](https://womanclub.blog/en/business-in-dubai/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme) | Free zone company or mainland company | 1-4 weeks | 0% up to AED 375,000 profit, then 9% | Total first year in a free zone is about AED 20,000-29,000 |
+| [Cyprus](https://womanclub.blog/en/business-in-cyprus/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme) | Ltd or self-employed | 1-2 weeks | 15% corporate tax from 2026; personal income tax-free up to EUR 22,000 | Audit is required for every company |
+| [Germany](https://womanclub.blog/en/business-in-germany/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme) | Freiberufler or Gewerbe | 1-3 weeks | Progressive income tax; trade tax allowance EUR 24,500 for sole traders | Bureaucracy and language |
+| [Poland](https://womanclub.blog/en/business-in-poland/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme) | JDG (sole trader) or sp. z o.o. | 1 day online (JDG) | JDG 12/32%, flat 19% or ryczalt 2-17%; company CIT 9% or 19% | JDG is open only with certain residence statuses |
+| [United Kingdom](https://womanclub.blog/en/business-in-uk/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme) | Private limited company | usually within 24 hours online | 19% on profit up to GBP 50,000, 25% above GBP 250,000 | Identity verification with Companies House is required |
+| [Turkey](https://womanclub.blog/en/business-in-turkey/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme) | Ltd. Sti. or A.S. | 2-4 weeks with documents | 25% corporate tax | Monthly accountant is mandatory |
+| [Thailand](https://womanclub.blog/en/business-in-thailand/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme) | Company, foreign share up to 49% for restricted activities | 1-2 months | SME: 0% up to THB 300,000 profit, 15% up to THB 3 million, then 20% | Up to 100% foreign ownership needs BOI, a licence or a treaty |
+| [Vietnam](https://womanclub.blog/en/business-in-vietnam/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme) | Foreign-invested company (LLC) | 1-3 months | 15% with revenue up to VND 3 billion, 17% up to VND 50 billion, then 20% | The household business form is not open to foreigners |
+| [Indonesia (Bali)](https://womanclub.blog/en/business-in-bali/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme) | PT PMA (foreign-owned company) | 1-2 months | 22% corporate tax; new companies cannot use the 0.5% turnover tax since 22 April 2026 | Paid-up capital IDR 2.5 billion; no work for Indonesian clients on E33G |
 
 As of December 2026. Rules change every year: check the official site from the CSV before you decide. This is general information, not legal or tax advice.
 
@@ -106,6 +106,10 @@ As of December 2026. Rules change every year: check the official site from the C
 
 - [Starting a business in Dubai: real first-year costs](https://womanclub.blog/en/business-in-dubai/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme)
 - [Business ideas for women in Dubai](https://womanclub.blog/en/business-in-dubai/ideas/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme)
+- [How to start a business abroad as a woman](https://womanclub.blog/en/start-a-business-abroad/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme)
+- [Best countries for expat women to start a business](https://womanclub.blog/en/best-countries-to-start-a-business/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme)
+- [Dubai free zone vs mainland: costs explained](https://womanclub.blog/en/business-in-dubai/free-zone/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme)
+- [Business ideas for expats in Vietnam](https://womanclub.blog/en/business-in-vietnam/ideas/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme)
 - [All articles in English](https://womanclub.blog/en/?utm_source=github&utm_medium=referral&utm_campaign=geo-repo&utm_content=en-readme)
 
 Found a mistake or a changed rule? Open an issue with a link to the official source.
